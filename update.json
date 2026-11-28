@@ -1,7 +1,1 @@
-{
-  "version": "1.5.1",
-  "name": "RVC TV v1.5.1",
-  "notes": "See the release page for details.",
-  "url": "https://github.com/rvctech/RVCTv-releases/releases/download/v1.5.1/RVCTv-v1.5.1.apk",
-  "releaseUrl": "https://github.com/rvctech/RVCTv-releases/releases/tag/v1.5.1"
-}
+{"version":"1.5.1","name":"RVC TV v1.5.1","notes":"RVC TV v1.5.1\n\nTV side rail\n- The rail no longer resizes the content pane when it expands. Its layout slot stays at icon width, so posters and the hero never shift under the D-pad.\n- Added a clear accent marker on the selected destination, a divider between browsing and Search/Settings, and a saved-title count on My List.\n- Rail items now expose proper TalkBack labels and selected state.\n\nBrowsing\n- Fixed the up/down jump when switching categories from the Movies or Series chips. The current grid stays visible while the next category loads, and each category starts cleanly at the top.\n- An in-flight \"load more\" request can no longer append the previous category\u0027s titles after a switch.\n\nPlayback\n- Season finales now advance to the next season\u0027s first episode instead of erroring on a nonexistent episode.\n- The series finale no longer offers Next Ep or creates a phantom Continue Watching entry, and Cancel now fully suppresses auto-advance.\n\nTV continues to play natively with ExoPlayer; phones continue to use the WebView embed.","url":"https://github.com/rvctech/RVCTv-releases/releases/download/v1.5.1/RVCTv-v1.5.1.apk","releaseUrl":"https://github.com/rvctech/RVCTv-releases/releases/tag/v1.5.1"}
