@@ -1,7 +1,7 @@
 {
-  "version": "1.5.3",
-  "name": "RVC TV v1.5.3",
-  "notes": "RVC TV v1.5.3\n\nTV side rail\n- Restored the original D-pad behaviour: the rail expands when focused and all six destinations (Home, Movies, Series, My List, Search, Settings) can be reached with the remote again.\n\nEarlier fixes from 1.5.0–1.5.2 remain in place: full title and English CC in the player, My List tabs, category chips, stable category switching, and correct season/season-finale navigation.\n\nTV continues to play natively with ExoPlayer; phones continue to use the WebView embed.\n",
-  "url": "https://github.com/rvctech/RVCTv-releases/releases/download/v1.5.3/RVCTv-v1.5.3.apk",
-  "releaseUrl": "https://github.com/rvctech/RVCTv-releases/releases/tag/v1.5.3"
+  "version": "1.5.4",
+  "name": "RVC TV v1.5.4",
+  "notes": "RVC TV v1.5.4 — visual polish\n\nTheme and brand\n- Each theme now has a subtly tinted near-black canvas instead of identical pure black, and button labels automatically pick the readable text colour.\n- The splash screen uses the active theme colour and the same wordmark as the app, so launch and UI feel like one product.\n\nHome and browsing\n- Hero artwork is less heavily darkened, the title logo now appears on phones too, and Watch Now is a proper button with a play icon.\n- Top 10 rank numerals are readable against the background.\n- Image placeholders and skeletons now use the same shimmer sweep.\n- Empty states share one consistent design across My List and category browsing.\n\nPlayer and motion\n- Focus scale, border and colour now animate on the same timing, so D-pad focus settles in one motion.\n- Playback settings is wider on TV with a lighter scrim and a clearer distinction between selected and focused rows.\n- Player buttons and hint pills now use the app's shared corner tokens.\n- Mobile browse screens respect the status bar, so headings no longer crowd the clock and icons.\n\nVerified on the Android TV emulator: home, rail D-pad navigation, category switching, details, playback, the playback settings panel and My List all work without crashes.\n\nTV continues to play natively with ExoPlayer; phones continue to use the WebView embed.\n",
+  "url": "https://github.com/rvctech/RVCTv-releases/releases/download/v1.5.4/RVCTv-v1.5.4.apk",
+  "releaseUrl": "https://github.com/rvctech/RVCTv-releases/releases/tag/v1.5.4"
 }
