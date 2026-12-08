@@ -1,7 +1,7 @@
 {
-  "version": "1.8.1",
-  "name": "RVC TV v1.8.1",
-  "notes": "RVC TV v1.8.1 — EmbedMaster video and search D-pad fixes\n\nEmbedMaster on TV\n- Fixed EmbedMaster playing audio with a black screen. On Android TV the WebView decoded the video but its frames were never composited; a SurfaceView is now placed beneath the WebView, so the picture renders.\n- EmbedMaster stays on its own web player on TV by design: it serves obfuscated, extension-less fMP4 fragments with no HLS manifest, so there is no stable stream to hand to ExoPlayer. VidCore, VixSrc and VidLink continue to use the native player.\n\nSearch\n- Fixed the D-pad doing nothing after the on-screen keyboard closed. The search field kept focus and consumed Up/Down as cursor movement; once the keyboard is hidden those keys now move focus into and out of the results.\n\nVerified on the Android TV emulator: EmbedMaster video frames change during playback (not just audio), and Down/Up move focus from the search field to the results and back.\n",
-  "url": "https://github.com/rvctech/RVCTv-releases/releases/download/v1.8.1/RVCTv-v1.8.1.apk",
-  "releaseUrl": "https://github.com/rvctech/RVCTv-releases/releases/tag/v1.8.1"
+  "version": "1.9.0",
+  "name": "RVC TV v1.9.0",
+  "notes": "RVC TV v1.9.0 — new native sources, EmbedMaster removed\n\nSources\n- Added VidFast and MultiEmbed as playback sources for movies and series. Both expose a normal HLS manifest, so on TV they play in the native ExoPlayer (ad-free) like VidCore, VixSrc and VidLink. They are available in Settings → Preferred Source, the player's source picker and the error picker.\n- Removed EmbedMaster. Its player only exposes obfuscated, extension-less media fragments with no HLS manifest, so it could never use the native player. If EmbedMaster was your saved preferred source, the app falls back to VidCore.\n\nVerified on the Android TV emulator: VidFast and MultiEmbed resolve their stream and play with the native player (ExoPlayer + hardware decoder), with no playback errors.\n",
+  "url": "https://github.com/rvctech/RVCTv-releases/releases/download/v1.9.0/RVCTv-v1.9.0.apk",
+  "releaseUrl": "https://github.com/rvctech/RVCTv-releases/releases/tag/v1.9.0"
 }
