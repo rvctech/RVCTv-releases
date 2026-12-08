@@ -1,7 +1,7 @@
 {
-  "version": "1.8.0",
-  "name": "RVC TV v1.8.0",
-  "notes": "RVC TV v1.8.0 — EmbedMaster source and a fuller TV side rail\n\nEmbedMaster\n- New EmbedMaster playback source (Settings → Preferred Source, the player's source picker, and the error picker). Movies use https://embedmaster.link/movie/{TMDB id}, series use /tv/{id}/{season}/{episode}.\n- Its player is a web app that cannot hand out a raw stream, so on TV EmbedMaster runs in the app's own web player instead of the native ExoPlayer path. Autoplay is enabled and the welcome page is skipped, per EmbedMaster's documented URL options.\n- TV keeps D-pad control: no touch/pointer emulation is used for EmbedMaster.\n- The hidden native-stream resolver is skipped for EmbedMaster, so it no longer raises a false \"Stream could not be resolved\" prompt.\n\nTV side rail\n- Search and Settings are now anchored to the bottom of the rail with a hairline divider, instead of leaving the lower half of the rail empty on 1080p screens. Home, Movies, Series and My List stay grouped at the top.\n\nVerified: debug APK builds, unit tests pass, and EmbedMaster playback was checked on the TV emulator (video decoding, autoplay, D-pad input).\n",
-  "url": "https://github.com/rvctech/RVCTv-releases/releases/download/v1.8.0/RVCTv-v1.8.0.apk",
-  "releaseUrl": "https://github.com/rvctech/RVCTv-releases/releases/tag/v1.8.0"
+  "version": "1.8.1",
+  "name": "RVC TV v1.8.1",
+  "notes": "RVC TV v1.8.1 — EmbedMaster video and search D-pad fixes\n\nEmbedMaster on TV\n- Fixed EmbedMaster playing audio with a black screen. On Android TV the WebView decoded the video but its frames were never composited; a SurfaceView is now placed beneath the WebView, so the picture renders.\n- EmbedMaster stays on its own web player on TV by design: it serves obfuscated, extension-less fMP4 fragments with no HLS manifest, so there is no stable stream to hand to ExoPlayer. VidCore, VixSrc and VidLink continue to use the native player.\n\nSearch\n- Fixed the D-pad doing nothing after the on-screen keyboard closed. The search field kept focus and consumed Up/Down as cursor movement; once the keyboard is hidden those keys now move focus into and out of the results.\n\nVerified on the Android TV emulator: EmbedMaster video frames change during playback (not just audio), and Down/Up move focus from the search field to the results and back.\n",
+  "url": "https://github.com/rvctech/RVCTv-releases/releases/download/v1.8.1/RVCTv-v1.8.1.apk",
+  "releaseUrl": "https://github.com/rvctech/RVCTv-releases/releases/tag/v1.8.1"
 }
