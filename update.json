@@ -1,7 +1,7 @@
 {
-  "version": "1.11.1",
-  "name": "RVC TV v1.11.1",
+  "version": "1.12.0",
+  "name": "RVC TV v1.12.0",
   "notes": "RVC TV v1.11.1 — remote long-press, Settings rail, and Continue Watching fixes\n\nRemote long-press (quick actions)\n- Holding OK on a movie or series card no longer jumps straight into Play: the release of the held OK button is no longer delivered to the popup's Play/Resume action. The quick-actions popup now stays open so you can choose Play, Trailer, My List, or Details. Applies on Home rows, Top 10, category/person/history grids, My List, and Continue Watching (Resume / Start over / Remove). Touch long-press works as before.\n\nSettings (TV)\n- The section rail now scrolls: \"Updates\" and \"About\" below \"Data\" were clipped off the bottom of the screen and unreachable. The focused section scrolls into view automatically, and section content has proper top/bottom padding.\n\nContinue Watching\n- The \"NEW EP\" badge is no longer hidden behind the series title: the title and episode info now sit below the backdrop instead of overlapping it, and the badge is slightly larger and easier to read.\n",
-  "url": "https://github.com/rvctech/RVCTv-releases/releases/download/v1.11.1/RVCTv-v1.11.1.apk",
-  "releaseUrl": "https://github.com/rvctech/RVCTv-releases/releases/tag/v1.11.1"
+  "url": "https://github.com/rvctech/RVCTv-releases/releases/download/v1.12.0/RVCTv-v1.12.0.apk",
+  "releaseUrl": "https://github.com/rvctech/RVCTv-releases/releases/tag/v1.12.0"
 }
