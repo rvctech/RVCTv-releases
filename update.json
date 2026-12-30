@@ -1,7 +1,7 @@
 {
-  "version": "1.12.0",
-  "name": "RVC TV v1.12.0",
-  "notes": "RVC TV v1.11.1 — remote long-press, Settings rail, and Continue Watching fixes\n\nRemote long-press (quick actions)\n- Holding OK on a movie or series card no longer jumps straight into Play: the release of the held OK button is no longer delivered to the popup's Play/Resume action. The quick-actions popup now stays open so you can choose Play, Trailer, My List, or Details. Applies on Home rows, Top 10, category/person/history grids, My List, and Continue Watching (Resume / Start over / Remove). Touch long-press works as before.\n\nSettings (TV)\n- The section rail now scrolls: \"Updates\" and \"About\" below \"Data\" were clipped off the bottom of the screen and unreachable. The focused section scrolls into view automatically, and section content has proper top/bottom padding.\n\nContinue Watching\n- The \"NEW EP\" badge is no longer hidden behind the series title: the title and episode info now sit below the backdrop instead of overlapping it, and the badge is slightly larger and easier to read.\n",
-  "url": "https://github.com/rvctech/RVCTv-releases/releases/download/v1.12.0/RVCTv-v1.12.0.apk",
-  "releaseUrl": "https://github.com/rvctech/RVCTv-releases/releases/tag/v1.12.0"
+  "version": "1.13.0",
+  "name": "RVC TV v1.13.0",
+  "notes": "RVC TV v1.13.0 — streaming provider rows and Home focus fix\n\nStreaming provider rows on Home\n- New rows group movies and series by streaming network: Netflix, Amazon Prime Video, Apple TV, HBO Max, Hulu, Disney+, Paramount+, and Peacock.\n- Each row merges TMDB movies and series available on that provider in your region, sorted by popularity.\n- Every provider row now has a View all chip that opens a full paginated grid mixing movies and series, with infinite scroll and correct detail routing for each title.\n- Fixed Paramount+ showing only 5 titles by switching to TMDB's current provider IDs; also added Peacock Premium Plus.\n\nHome focus\n- Dwelling on a title no longer pulls focus into the adaptive genre row (such as Sci-Fi): the extra row can still appear, but focus stays on the card you are browsing.\n",
+  "url": "https://github.com/rvctech/RVCTv-releases/releases/download/v1.13.0/RVCTv-v1.13.0.apk",
+  "releaseUrl": "https://github.com/rvctech/RVCTv-releases/releases/tag/v1.13.0"
 }
